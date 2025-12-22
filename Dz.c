@@ -11,12 +11,14 @@ float area_triangle(float a, float b, float c) {
 }
 
 // Функция для вывода названия фигуры
-void name(int a) {
+int name() {
     printf("треугольник");
+
+    return 0;
 }
 
 // Функция для рисования треугольника
-void draw_triangle(int a, int b, int c) {
+int draw_triangle(int a, int b, int c) {
     printf("\n");
     // Упрощенное рисование треугольника (равнобедренного)
     int height = a;
@@ -30,6 +32,8 @@ void draw_triangle(int a, int b, int c) {
         printf("\n");
     }
     printf("\n");
+
+    return 0;
 }
 
 int main() {
